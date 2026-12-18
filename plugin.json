@@ -1,0 +1,17 @@
+{
+  "name": "dvo-docker-compose-local-parity",
+  "displayName": "Production-Parity Docker Compose Environments and Healthchecks (Môi trường Docker Compose đồng nhất Production và Healthcheck)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dvo-docker-compose-local-parity",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Production-Parity Docker Compose Environments and Healthchecks | Môi trường Docker Compose đồng nhất Production và Healthcheck - Thiết kế stack Docker Compose tái lập dễ dàng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dvo-docker-compose-local-parity (Môi trường Docker Compose đồng nhất Production và Healthcheck) to my current task",
+    "Validate inputs and checklist for dvo-docker-compose-local-parity"
+  ]
+}
